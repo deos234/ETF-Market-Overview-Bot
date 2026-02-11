@@ -10,14 +10,14 @@ import requests
 import re
 import openai
 
-openai.api_key = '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'
+openai.api_key = ''
 
 
 # Function to fetch stock data
 def fetch_stock_data(category):
     url = f"https://yahoo-finance15.p.rapidapi.com/api/yahoo/co/collections/{category}"
     headers = {
-        "x-rapidapi-key": "eccecf376bmsh43a7d42a29d959ep1d3739jsn09bdac97bcc0",
+        "x-rapidapi-key": "",
         "x-rapidapi-host": "yahoo-finance15.p.rapidapi.com"
     }
     try:
